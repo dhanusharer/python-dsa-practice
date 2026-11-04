@@ -41,5 +41,6 @@ Each file contains a small program to demonstrate a specific concept or algorith
 
 ---
 
+
 If you want, I can also generate badges (e.g., Python version, license) or help you structure a *Topics* list (like “Python”, “Algorithms”, “DSA”).
 ::contentReference[oaicite:4]{index=4}
