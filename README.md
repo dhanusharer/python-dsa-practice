@@ -38,9 +38,7 @@ Each file contains a small program to demonstrate a specific concept or algorith
 ✔ Add a brief overview of what the repo contains — this helps visitors understand your project quickly. :contentReference[oaicite:2]{index=2}  
 ✔ Include instructions on how someone else can run your code. :contentReference[oaicite:3]{index=3}  
 ✔ Keep it clear and descriptive.
-
 ---
-
 
 If you want, I can also generate badges (e.g., Python version, license) or help you structure a *Topics* list (like “Python”, “Algorithms”, “DSA”).
 ::contentReference[oaicite:4]{index=4}
